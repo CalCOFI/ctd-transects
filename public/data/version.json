@@ -1,9 +1,9 @@
 {
-  "release": "v2026.11.26",
-  "built": "2026-12-07T23:39:56Z",
+  "release": "v2026.12.08",
+  "built": "2026-12-08T16:31:15Z",
   "citation": {
-    "release": "CalCOFI (2026). CalCOFI Integrated Database, release v2026.11.26 [Data set]. Scripps Institution of Oceanography, NOAA Fisheries, and California Department of Fish and Wildlife. https://doi.org/10.5281/zenodo.24562907",
-    "release_doi": "10.5281/zenodo.24562907",
+    "release": "CalCOFI (2026). CalCOFI Integrated Database, release v2026.12.08 [Data set]. Scripps Institution of Oceanography, NOAA Fisheries, and California Department of Fish and Wildlife. https://calcofi.io/db-schema/?v=v2026.12.08",
+    "release_doi": "10.5281/zenodo.22281994",
     "dataset": "Scripps Institution of Oceanography, UC San Diego, 2026. CalCOFI Hydrographic CTD Cast Profile Data. https://calcofi.org/data/oceanographic-data/ctd-cast-files/",
     "license": "CC-BY-4.0"
   }
